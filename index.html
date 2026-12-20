@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio de Fatima Ounbark, étudiante en deuxième année du cycle ingénieur en Génie Biomédical.">
+  <meta name="theme-color" content="#f7f1eb">
+  <title>Fatima Ounbark | Ingénieure Biomédicale</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Navigation principale">
+      <a class="brand" href="#accueil" aria-label="Fatima Ounbark, accueil">FO<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#accueil" data-i18n="navHome">Accueil</a>
+        <a href="#apropos" data-i18n="navAbout">À propos</a>
+        <a href="#competences" data-i18n="navSkills">Compétences</a>
+        <a href="#parcours" data-i18n="navJourney">Parcours</a>
+        <a href="#projets" data-i18n="navProjects">Projets</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="langToggle" aria-label="Switch language">EN</button>
+        <button class="icon-btn" id="themeToggle" aria-label="Activer le mode sombre" title="Mode clair / sombre">☾</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="accueil">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="heroEyebrow">PORTFOLIO · GÉNIE BIOMÉDICAL</span></p>
+        <h1>Fatima<br><em>Ounbark</em><span class="period">.</span></h1>
+        <p class="hero-role" data-i18n="heroRole">Étudiante en 2ème année du cycle d’ingénieur en Génie Biomédical</p>
+        <p class="hero-intro" data-i18n="heroIntro">À la rencontre de l’informatique, des systèmes embarqués et des technologies de santé.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="documents/cv_fatima_ounbark.pdf" download data-i18n="downloadCV">Télécharger mon CV <span>↓</span></a>
+          <a class="btn btn-text" href="#projets" data-i18n="discoverProjects">Découvrir mes projets ↗</a>
+        </div>
+        <div class="hero-meta"><span>UM6SS</span><i></i><span>Dakhla, Maroc</span><i></i><span data-i18n="available">Portfolio 2026</span></div>
+      </div>
+      <div class="hero-art" aria-label="Illustration abstraite inspirée du génie biomédical">
+        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+        <div class="art-card">
+          <div class="avatar">FO</div>
+          <div class="avatar-caption"><span>FATIMA OUNBARK</span><small>BIOMEDICAL ENGINEERING</small></div>
+        </div>
+        <div class="floating-chip chip-top">✳ <span data-i18n="chipHealth">Health tech</span></div>
+        <div class="floating-chip chip-bottom">⌁ <span>Signal · Systems · Code</span></div>
+        <span class="art-cross">＋</span><span class="art-dot"></span>
+      </div>
+      <a class="scroll-cue" href="#apropos"><span></span><small data-i18n="scroll">DÉFILER POUR EXPLORER</small></a>
+    </section>
+
+    <section class="section about-section" id="apropos">
+      <div class="container two-col">
+        <div class="section-heading">
+          <p class="eyebrow">01 / <span data-i18n="aboutEyebrow">QUI SUIS-JE ?</span></p>
+          <h2 data-i18n="aboutTitle">La technologie<br><em>au service du vivant.</em></h2>
+          <div class="decor-line"></div>
+        </div>
+        <div class="about-content">
+          <p class="lead" data-i18n="aboutText">Étudiante en deuxième année du cycle d’ingénieur en Génie Biomédical à l’UM6SS, je m’intéresse aux technologies qui contribuent à améliorer les soins et l’environnement hospitalier. Mon parcours en informatique et systèmes embarqués m’a permis d’explorer le développement logiciel, l’électronique, l’automatique et le traitement du signal. À travers mes stages et projets académiques, je développe une approche polyvalente de l’ingénierie biomédicale et souhaite approfondir mes compétences sur le terrain.</p>
+          <div class="about-facts">
+            <div><strong>03</strong><span data-i18n="factInternships">Stages réalisés</span></div>
+            <div><strong>08</strong><span data-i18n="factProjects">Projets académiques</span></div>
+            <div><strong>02</strong><span data-i18n="factFields">Parcours complémentaires</span></div>
+          </div>
+          <p class="small-note" data-i18n="aboutNote">Intérêts : dispositifs médicaux · instrumentation · traitement du signal · systèmes intelligents.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills-section" id="competences">
+      <div class="container">
+        <div class="section-top">
+          <div><p class="eyebrow">02 / <span data-i18n="skillsEyebrow">SAVOIR-FAIRE</span></p><h2 data-i18n="skillsTitle">Compétences <em>techniques.</em></h2></div>
+          <p class="section-aside" data-i18n="skillsAside">Des outils et des connaissances mobilisés dans mes travaux pratiques, stages et projets.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3 data-i18n="skill1">Programmation</h3><p><b>C · Python · Java · PHP</b></p><p data-i18n="skill1task">Développer des programmes et des applications répondant à un besoin fonctionnel.</p></article>
+          <article class="skill-card"><div class="skill-icon">⌗</div><h3 data-i18n="skill2">Développement web</h3><p><b>HTML · CSS · JavaScript</b></p><p data-i18n="skill2task">Structurer et styliser des pages web ; ajouter des interactions simples en JavaScript.</p></article>
+          <article class="skill-card"><div class="skill-icon">▤</div><h3 data-i18n="skill3">Bases de données</h3><p><b>SQL · MySQL</b></p><p data-i18n="skill3task">Concevoir et interroger une base de données relationnelle.</p></article>
+          <article class="skill-card"><div class="skill-icon">⌁</div><h3 data-i18n="skill4">Systèmes embarqués</h3><p><b>Arduino · VHDL · RFID</b></p><p data-i18n="skill4task">Programmer et simuler des systèmes électroniques embarqués.</p></article>
+          <article class="skill-card"><div class="skill-icon">◉</div><h3 data-i18n="skill5">Simulation & ingénierie</h3><p><b>Proteus · MATLAB/Simulink</b></p><p data-i18n="skill5task">Modéliser, simuler et analyser le comportement de systèmes.</p></article>
+          <article class="skill-card"><div class="skill-icon">⌘</div><h3 data-i18n="skill6">Réseaux & outils</h3><p><b>Cisco Packet Tracer · VS Code · MySQL Workbench</b></p><p data-i18n="skill6task">Configurer des topologies réseau et utiliser des environnements de développement.</p></article>
+          <article class="skill-card"><div class="skill-icon">▦</div><h3 data-i18n="skill7">Bureautique</h3><p><b>Word · Excel · PowerPoint</b></p><p data-i18n="skill7task">Organiser des données, produire des documents et préparer des présentations.</p></article>
+          <article class="skill-card"><div class="skill-icon">↗</div><h3 data-i18n="skill8">Collaboration & versioning</h3><p><b>Git · GitHub</b></p><p data-i18n="skill8task">Utiliser les bases du suivi de versions et partager un projet.</p></article>
+        </div>
+        <!--<p class="skills-footnote" data-i18n="skillsFootnote">Niveaux non quantifiés : les compétences sont présentées à travers les tâches réalisées et les outils utilisés dans les projets.</p>-->
+      </div>
+    </section>
+
+    <section class="section journey-section" id="parcours">
+      <div class="container">
+        <div class="section-top">
+          <div><p class="eyebrow">03 / <span data-i18n="journeyEyebrow">MON PARCOURS</span></p><h2 data-i18n="journeyTitle">Apprendre, <em>expérimenter.</em></h2></div>
+          <p class="section-aside" data-i18n="journeyAside">Une formation à la croisée de l’informatique et des sciences biomédicales.</p>
+        </div>
+        <div class="journey-columns">
+          <div>
+            <h3 class="column-title"><span>✳</span><span data-i18n="education">Formation</span></h3>
+            <div class="timeline">
+              <article class="timeline-item"><span class="timeline-date">2025 – 2027</span><h4>Cycle d’ingénieur en Génie Biomédical</h4><p>Université Mohammed VI des Sciences et de la Santé (UM6SS) · Dakhla</p><small data-i18n="currentStudy">En cours — 2ème année</small></article>
+              <article class="timeline-item"><span class="timeline-date">2024 – 2025</span><h4>Licence — Systèmes Informatiques Embarqués</h4><p>École Supérieure de Technologie de Dakhla</p></article>
+              <article class="timeline-item"><span class="timeline-date">2022 – 2024</span><h4>DUT — Génie Informatique</h4><p>École Supérieure de Technologie de Dakhla</p></article>
+              <article class="timeline-item"><span class="timeline-date">2022</span><h4>Baccalauréat — Sciences Physiques et Chimiques</h4><p>Dakhla, Maroc</p></article>
+            </div>
+          </div>
+          <div>
+            <h3 class="column-title"><span>✳</span><span data-i18n="experience">Expériences</span></h3>
+            <div class="timeline">
+              <article class="timeline-item"><span class="timeline-date" data-i18n="recentInternship">Stage d’initiation · 1ère année cycle ingénieur</span><h4>Centre Hospitalier Régional Oued Eddahab (CHROD)</h4><p data-i18n="hospitalMission">Observation et découverte des équipements biomédicaux et de l’environnement hospitalier.</p></article>
+              <article class="timeline-item"><span class="timeline-date">Stage de fin d’études · 2ème année DUT</span><h4>Green Development Ecotourisme</h4><p data-i18n="greenMission">Développement d’une application web de gestion des rendez-vous médicaux.</p><small>Python · Django · HTML · CSS · JavaScript · Base de données</small></article>
+              <article class="timeline-item"><span class="timeline-date">Stage d’initiation · 1ère année DUT</span><h4>L'Académie Régionale de l'Éducation et de la Formation de Dakhla-Oued Eddahab (AREFOD)</h4><p data-i18n="arefodMission">Gestion des données et travaux sur Excel.</p></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projets">
+      <div class="container">
+        <div class="section-top">
+          <div><p class="eyebrow">04 / <span data-i18n="projectsEyebrow">SÉLECTION DE TRAVAUX</span></p><h2 data-i18n="projectsTitle">Projets <em>académiques.</em></h2></div>
+          <p class="section-aside" data-i18n="projectsAside">Des réalisations qui illustrent mon apprentissage et mon intérêt pour les systèmes utiles au quotidien et à la santé.</p>
+        </div>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-image"><img src="images/library.svg" alt="Illustration d'une application de gestion de bibliothèque"><span>01 / SOFTWARE</span></div><div class="project-body"><p class="project-type" data-i18n="pTypeSoftware">DÉVELOPPEMENT LOGICIEL · DUT</p><h3 data-i18n="p1title">Gestion de bibliothèque</h3><p data-i18n="p1desc">Application desktop réalisée avec Java Swing pour organiser la gestion d’une bibliothèque.</p><details><summary data-i18n="details">Voir les détails</summary><div class="detail-content"><p><b data-i18n="objective">Objectif :</b> <span data-i18n="p1obj">Faciliter la gestion des ressources d’une bibliothèque.</span></p><p><b data-i18n="contribution">Contribution :</b> <span data-i18n="p1con">Conception et développement d’une application desktop.</span></p><p><b data-i18n="tools">Outils :</b> Java, Java Swing.</p><p><b data-i18n="result">Résultat :</b> <span data-i18n="p1res">Application de gestion développée dans le cadre de la formation.</span></p></div></details></div></article>
+          <article class="project-card"><div class="project-image"><img src="images/hrms.svg" alt="Illustration d'un tableau de bord de gestion des ressources humaines"><span>02 / WEB</span></div><div class="project-body"><p class="project-type" data-i18n="pTypeWeb">DÉVELOPPEMENT WEB · PFE DUT</p><h3 data-i18n="p2title">Gestion des ressources humaines</h3><p data-i18n="p2desc">Application web Django pour gérer les employés, départements, présences, congés et recrutement.</p><details><summary data-i18n="details">Voir les détails</summary><div class="detail-content"><p><b data-i18n="objective">Objectif :</b> <span data-i18n="p2obj">Centraliser les principales opérations de gestion RH.</span></p><p><b data-i18n="contribution">Contribution :</b> <span data-i18n="p2con">Participation à la conception et au développement de l’application de fin d’études.</span></p><p><b data-i18n="tools">Outils :</b> Python, Django, SQLite, HTML, CSS, JavaScript, Bootstrap.</p><p><b data-i18n="result">Résultat :</b> <span data-i18n="p2res">Application web de gestion RH réalisée dans le cadre du PFE.</span></p></div></details></div></article>
+          <article class="project-card"><div class="project-image"><img src="images/rfid.svg" alt="Illustration d'un système de présence RFID"><span>03 / EMBEDDED</span></div><div class="project-body"><p class="project-type" data-i18n="pTypeEmbedded">SYSTÈMES EMBARQUÉS · LICENCE</p><h3 data-i18n="p3title">Gestion de présence RFID</h3><p data-i18n="p3desc">Système de gestion de présence basé sur l’identification par RFID.</p><details><summary data-i18n="details">Voir les détails</summary><div class="detail-content"><p><b data-i18n="objective">Objectif :</b> <span data-i18n="p3obj">Étudier une solution d’identification et d’enregistrement des présences.</span></p><p><b data-i18n="contribution">Contribution :</b> <span data-i18n="p3con">Conception et simulation du système dans le cadre de la licence.</span></p><p><b data-i18n="tools">Outils :</b> Arduino, RFID, Proteus.</p><p><b data-i18n="result">Résultat :</b> <span data-i18n="p3res">Prototype/simulation académique du système de présence.</span></p></div></details></div></article>
+          <article class="project-card"><div class="project-image"><img src="images/traffic.svg" alt="Illustration d'un carrefour avec feux de circulation"><span>04 / EMBEDDED</span></div><div class="project-body"><p class="project-type" data-i18n="pTypeEmbedded">SYSTÈMES EMBARQUÉS · LICENCE</p><h3 data-i18n="p4title">Gestion des feux de circulation</h3><p data-i18n="p4desc">Système de contrôle des feux routiers développé autour de cartes Arduino.</p><details><summary data-i18n="details">Voir les détails</summary><div class="detail-content"><p><b data-i18n="objective">Objectif :</b> <span data-i18n="p4obj">Reproduire la logique de commande d’un carrefour.</span></p><p><b data-i18n="contribution">Contribution :</b> <span data-i18n="p4con">Programmation et simulation du fonctionnement des feux.</span></p><p><b data-i18n="tools">Outils :</b> Arduino, langage C/C++, Proteus.</p><p><b data-i18n="result">Résultat :</b> <span data-i18n="p4res">Système de feux simulé dans le cadre de la formation.</span></p></div></details></div></article>
+          <article class="project-card"><div class="project-image"><img src="images/nurse.svg" alt="Illustration d'un système d'appel infirmier"><span>05 / BIOMED</span></div><div class="project-body"><p class="project-type" data-i18n="pTypeBiomedical">GÉNIE BIOMÉDICAL · CYCLE INGÉNIEUR</p><h3 data-i18n="p5title">Système de priorité d’appel infirmier</h3><p data-i18n="p5desc">Conception et simulation d’un système d’appel infirmier intégrant une gestion des priorités.</p><details><summary data-i18n="details">Voir les détails</summary><div class="detail-content"><p><b data-i18n="objective">Objectif :</b> <span data-i18n="p5obj">Étudier un dispositif permettant de gérer les appels et leur priorité.</span></p><p><b data-i18n="contribution">Contribution :</b> <span data-i18n="p5con">Conception logique et simulation du système.</span></p><p><b data-i18n="tools">Outils :</b> VHDL, Proteus, Arduino.</p><p><b data-i18n="result">Résultat :</b> <span data-i18n="p5res">Simulation académique du système de priorité d’appel.</span></p></div></details></div></article>
+          <article class="project-card"><div class="project-image"><img src="images/ppg.svg" alt="Illustration d'une onde de photopléthysmographie PPG"><span>06 / SIGNAL</span></div><div class="project-body"><p class="project-type" data-i18n="pTypeBiomedical">GÉNIE BIOMÉDICAL · CYCLE INGÉNIEUR</p><h3 data-i18n="p6title">Analyse du signal PPG</h3><p data-i18n="p6desc">Étude d’un signal photopléthysmographique pour déterminer des paramètres cardiovasculaires.</p><details><summary data-i18n="details">Voir les détails</summary><div class="detail-content"><p><b data-i18n="objective">Objectif :</b> <span data-i18n="p6obj">Explorer l’information cardiovasculaire portée par le signal PPG.</span></p><p><b data-i18n="contribution">Contribution :</b> <span data-i18n="p6con">Analyse et étude du signal dans le cadre d’un projet de traitement du signal.</span></p><p><b data-i18n="tools">Outils :</b> Traitement du signal, outils de calcul/programmation.</p><p><b data-i18n="result">Résultat :</b> <span data-i18n="p6res">Étude académique orientée vers l’extraction de paramètres cardiovasculaires.</span></p></div></details></div></article>
+          <article class="project-card"><div class="project-image"><img src="images/solar.svg" alt="Illustration de panneaux photovoltaïques alimentant un bâtiment"><span>07 / ENERGY</span></div><div class="project-body"><p class="project-type" data-i18n="pTypeEnergy">ÉNERGIE · CYCLE INGÉNIEUR</p><h3 data-i18n="p7title">Éclairage photovoltaïque de l’école</h3><p data-i18n="p7desc">Dimensionnement d’un système d’éclairage alimenté par des panneaux photovoltaïques.</p><details><summary data-i18n="details">Voir les détails</summary><div class="detail-content"><p><b data-i18n="objective">Objectif :</b> <span data-i18n="p7obj">Dimensionner une installation photovoltaïque dédiée à l’éclairage de l’établissement.</span></p><p><b data-i18n="contribution">Contribution :</b> <span data-i18n="p7con">Étude des besoins énergétiques et dimensionnement du système.</span></p><p><b data-i18n="tools">Outils :</b> Calculs de dimensionnement, énergie photovoltaïque.</p><p><b data-i18n="result">Résultat :</b> <span data-i18n="p7res">Proposition de dimensionnement pour l’alimentation de l’éclairage.</span></p></div></details></div></article>
+          <article class="project-card"><div class="project-image"><img src="images/incubator.svg" alt="Illustration d'un incubateur néonatal et de son contrôle thermique"><span>08 / CONTROL</span></div><div class="project-body"><p class="project-type" data-i18n="pTypeBiomedical">GÉNIE BIOMÉDICAL · CYCLE INGÉNIEUR</p><h3 data-i18n="p8title">Contrôle de température d’un incubateur néonatal</h3><p data-i18n="p8desc">Modélisation et simulation d’un système de régulation thermique pour incubateur néonatal.</p><details><summary data-i18n="details">Voir les détails</summary><div class="detail-content"><p><b data-i18n="objective">Objectif :</b> <span data-i18n="p8obj">Étudier la régulation de la température d’un incubateur néonatal.</span></p><p><b data-i18n="contribution">Contribution :</b> <span data-i18n="p8con">Modélisation et simulation du système de contrôle.</span></p><p><b data-i18n="tools">Outils :</b> MATLAB, Simulink, automatique.</p><p><b data-i18n="result">Résultat :</b> <span data-i18n="p8res">Modèle simulé de contrôle de température.</span></p></div></details></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-wrap">
+        <div class="contact-copy">
+          <p class="eyebrow">05 / <span data-i18n="contactEyebrow">ÉCHANGEONS</span></p>
+          <h2 data-i18n="contactTitle">Un projet, une opportunité ?<br><em>Parlons-en.</em></h2>
+          <p data-i18n="contactText">Je suis ouverte aux échanges autour du génie biomédical, des technologies de santé et des opportunités de stage.</p>
+          <a class="email-link" href="mailto:ounbarkfatiam@gmail.com">ounbarkfatima@gmail.com ↗</a>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/o-fatima-541488457" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="https://github.com/fatima-ounb" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label for="name" data-i18n="formName">Nom</label><input id="name" name="name" type="text" required placeholder="Votre nom">
+          <label for="email" data-i18n="formEmail">E-mail</label><input id="email" name="email" type="email" required placeholder="nom@exemple.com">
+          <label for="message" data-i18n="formMessage">Message</label><textarea id="message" name="message" rows="4" required placeholder="Votre message..."></textarea>
+          <button class="btn btn-primary" type="submit" data-i18n="send">Envoyer le message ↗</button>
+          <p class="form-hint" data-i18n="formHint">Le formulaire ouvre votre application e-mail pour envoyer le message.</p>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner"><a class="brand" href="#accueil">FO<span>.</span></a><p>© <span id="year"></span> Fatima Ounbark · <span data-i18n="footerText">Conçu avec curiosité et passion.</span></p><a href="#accueil" class="back-top" data-i18n="backTop">Retour en haut ↑</a></div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
